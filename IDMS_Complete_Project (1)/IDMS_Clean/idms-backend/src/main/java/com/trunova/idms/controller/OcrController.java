@@ -20,7 +20,7 @@ public class OcrController {
     public ResponseEntity<ApiResponse<Map<String, Object>>> getOcrData(@PathVariable Long id) {
         return ocrDataRepository.findByDocument_DocumentId(id)
             .map(ocr -> ResponseEntity.ok(ApiResponse.success("OCR data retrieved",
-                Map.of(
+                Map.<String, Object>of(
                     "documentId",      id,
                     "extractedText",   ocr.getExtractedText() != null ? ocr.getExtractedText() : "",
                     "wordCount",       ocr.getWordCount()       != null ? ocr.getWordCount()       : 0,
@@ -30,6 +30,6 @@ public class OcrController {
                     "processedAt",     ocr.getProcessedAt().toString()
                 ))))
             .orElse(ResponseEntity.ok(ApiResponse.success("OCR not yet processed",
-                Map.of("documentId", id, "extractedText", "", "wordCount", 0))));
+                Map.<String, Object>of("documentId", id, "extractedText", "", "wordCount", 0))));
     }
 }
