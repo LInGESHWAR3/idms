@@ -1,0 +1,51 @@
+text,category
+invoice amount due payment total billing GST supplier,Invoice
+tax invoice purchase order payment terms net days,Invoice
+commercial invoice export customs value freight,Invoice
+debit note credit note adjustment reference number,Invoice
+receipt payment received amount bank transfer,Invoice
+proforma invoice quotation delivery terms amount,Invoice
+billing statement account outstanding balance due,Invoice
+invoice number INV total amount payable inclusive tax,Invoice
+vendor payment invoice approved amount disbursed,Invoice
+purchase invoice goods received note verification,Invoice
+this agreement entered parties terms conditions clause,Contract
+non disclosure agreement NDA confidential information,Contract
+employment contract terms salary benefits notice period,Contract
+service agreement scope deliverables payment schedule,Contract
+memorandum understanding MOU parties cooperation,Contract
+lease agreement tenant landlord rent deposit premises,Contract
+software license agreement intellectual property rights,Contract
+partnership agreement profit sharing dissolution,Contract
+settlement agreement dispute resolution compensation,Contract
+vendor agreement supplier warranty indemnification,Contract
+quarterly financial report revenue expenses profit loss,Report
+project status report progress milestones completed,Report
+annual report company performance shareholders directors,Report
+technical report findings methodology conclusion,Report
+market research survey consumer behavior trends,Report
+audit report internal controls compliance observations,Report
+incident report date time root cause corrective action,Report
+performance appraisal employee KPI targets rating,Report
+feasibility study cost benefit analysis risks,Report
+research report literature review statistical results,Report
+certificate completion certify successfully completed,Certificate
+degree certificate bachelor master awarded university,Certificate
+professional certification examination passed score,Certificate
+training certificate attended workshop seminar hours,Certificate
+birth certificate name date place registration,Certificate
+experience certificate employment period designation,Certificate
+ISO certification quality management system compliance,Certificate
+medical certificate fitness examination conducted doctor,Certificate
+award certificate recognition excellence performance,Certificate
+NOC no objection certificate issued favour,Certificate
+meeting agenda items discussion points attendees,Other
+memo internal communication department action required,Other
+presentation slides overview key points summary,Other
+company policy guidelines rules regulations employees,Other
+newsletter updates announcements events upcoming,Other
+form application name address details submission,Other
+user manual instructions steps procedure guide,Other
+photograph image scan document reference attached,Other
+general information reference miscellaneous document,Other
+letter correspondence addressed subject regards,Other
